@@ -1,55 +1,17 @@
-# Nom du projet
+# D1 — Erreurs asymétriques : classes déséquilibrées, coûts et explication
 
 ## Groupe
 
 | Membre | Contribution principale |
 |---|---|
-| À compléter | À compléter |
+| member1 | Pipeline de données, baseline naïve, modèles avec ré-échantillonnage/pondération |
+| member2 | Matrice de coûts métier, optimisation du seuil, analyse coût totale |
+| member3 | Explicabilité SHAP/LIME, vérification de cohérence, analyse d'erreurs |
 
 ## Sujet
 
-- **Identifiant du catalogue :** à compléter
-- **Problématique :** à compléter
-- **MVP :** à compléter
+- **Identifiant du catalogue :** D1
+- **Problématique :** Détecter des événements rares (défaillances/intrusions) dans un jeu de données fortement déséquilibré, où le coût d'un faux négatif est bien supérieur à celui d'un faux positif. L'accuracy est trompeuse ; on optimise le coût métier et on explique les décisions.
+- **MVP :** Pipeline reproductible sur NSL-KDD (hors scoring crédit) : baseline majoritaire → modèles avec pondération/SMOTE → seuil choisi par minimisation du coût → explication SHAP/LIME → analyse d'erreurs chiffrée par sous-groupe.
 
 ## Architecture
-
-Décrivez les composants, les flux de données, les modèles et services externes. Ajoutez un schéma si utile.
-
-## Installation
-
-```bash
-# Commandes reproductibles à compléter
-```
-
-Figez les versions dans un fichier de dépendances ou un lockfile adapté à votre écosystème. Copiez `.env.example` vers `.env`, puis renseignez localement les valeurs. Ne commitez jamais `.env`.
-
-## Utilisation
-
-```bash
-# Commande de lancement à compléter
-```
-
-## Tests
-
-```bash
-# Commande de test non interactive à compléter
-```
-
-Indiquez les résultats obtenus et les cas d'échec couverts.
-
-## Résultats et évaluation
-
-Présentez la baseline, le protocole, les métriques, les résultats et leur interprétation. Ne sélectionnez pas uniquement les exemples favorables.
-
-## Limites et plan B
-
-Documentez les limites connues, le coût, les dépendances externes et le mode de démonstration de secours.
-
-## Répartition du travail
-
-Expliquez la contribution de chaque membre et le mode de collaboration.
-
-## Licence et références
-
-Listez les licences du code, des modèles et des données, puis les ressources utilisées.
